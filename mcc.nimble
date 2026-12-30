@@ -2,12 +2,12 @@
 
 version       = "0.1.0"
 author        = "Will Kennedy"
-description   = "A new awesome nimble package"
-license       = "MPL-2.0"
+description   = "A C89-compliant(ish) C compiler targetting Mipsy assembly"
+license       = "GPL-2.0-or-later"
 srcDir        = "src"
 bin           = @["mcc"]
 
 
 # Dependencies
 
-requires "nim >= 2.0.8"
+requires "nim >= 2.2.10"
