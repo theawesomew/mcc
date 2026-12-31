@@ -1,3 +1,7 @@
+# Features
+
+- [] Compiles basic `int main(void) { return 1; }` function
+
 # License
 
 Copyright &copy; 2026 William Kennedy
